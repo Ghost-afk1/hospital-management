@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Backend
+backend/local-database/
+.env
+
+# Frontend Build
+frontend/dist/
+frontend/build/
+
+# OS Files
+.DS_Store
+Thumbs.db
