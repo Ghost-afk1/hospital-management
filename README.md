@@ -106,7 +106,4 @@ Hospital-Management-Project/
 * **CSS Architecture:** The project intentionally avoids utility-first frameworks (like Tailwind) in favor of a centralized, highly-curated CSS variable system (`index.css`). This allows for instantaneous, robust Light/Dark mode switching without bloating the JSX payload.
 * **Database Persistence:** The `server.js` file implements a custom lock-file clearing algorithm to ensure the in-memory MongoDB replica set survives process crashes, giving you the convenience of a local DB without the setup overhead of installing MongoDB natively on Windows/Mac.
 
----
-<div align="center">
-  <p>Built with ❤️ for modern healthcare management.</p>
-</div>
+
